@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "northside_headstart",
+      "front_man": "provider_desk",
+      "aliases": [
+        "northside_headstart",
+        "provider_desk"
+      ],
+      "url": "northside_headstart"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

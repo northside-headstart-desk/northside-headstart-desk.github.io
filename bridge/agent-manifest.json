@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "northside_headstart"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
