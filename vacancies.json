@@ -26,21 +26,21 @@
         "fri"
       ],
       "day_length": "full",
-      "available_from": "2026-12-26",
-      "published_at": "2026-12-09T11:17:00.037Z",
-      "expires_at": "2026-12-23T11:17:00.037Z",
+      "available_from": "2026-12-28",
+      "published_at": "2026-12-11T01:23:29.306Z",
+      "expires_at": "2026-12-25T01:23:29.306Z",
       "waitlist_open": true,
       "waitlist_length": 4,
       "tour_slots": [
         {
           "id": "nor-t1",
-          "starts_at": "2026-12-14T11:17:00.037Z",
+          "starts_at": "2026-12-16T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         },
         {
           "id": "nor-t2",
-          "starts_at": "2026-12-19T11:17:00.037Z",
+          "starts_at": "2026-12-21T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         }
@@ -60,15 +60,15 @@
         "fri"
       ],
       "day_length": "full",
-      "available_from": "2026-12-30",
-      "published_at": "2026-12-10T11:17:00.037Z",
-      "expires_at": "2026-12-24T11:17:00.037Z",
+      "available_from": "2027-01-01",
+      "published_at": "2026-12-12T01:23:29.306Z",
+      "expires_at": "2026-12-26T01:23:29.306Z",
       "waitlist_open": true,
       "waitlist_length": 3,
       "tour_slots": [
         {
           "id": "nor-t3",
-          "starts_at": "2026-12-15T11:17:00.037Z",
+          "starts_at": "2026-12-17T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         }
@@ -88,15 +88,15 @@
         "fri"
       ],
       "day_length": "full",
-      "available_from": "2027-01-26",
-      "published_at": "2026-12-08T11:17:00.037Z",
-      "expires_at": "2026-12-22T11:17:00.037Z",
+      "available_from": "2027-01-28",
+      "published_at": "2026-12-10T01:23:29.306Z",
+      "expires_at": "2026-12-24T01:23:29.306Z",
       "waitlist_open": true,
       "waitlist_length": 2,
       "tour_slots": [
         {
           "id": "nor-t4",
-          "starts_at": "2026-12-18T11:17:00.037Z",
+          "starts_at": "2026-12-20T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         }
@@ -104,6 +104,6 @@
       "notes": "Toddler subsidy waitlist."
     }
   ],
-  "generated_at": "2026-12-12T11:17:00.079Z",
+  "generated_at": "2026-12-14T01:23:29.365Z",
   "demo_seed": true
 }
