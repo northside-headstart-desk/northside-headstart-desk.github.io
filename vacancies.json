@@ -27,8 +27,8 @@
       ],
       "day_length": "full",
       "available_from": "2026-12-28",
-      "published_at": "2026-12-11T01:23:29.306Z",
-      "expires_at": "2026-12-25T01:23:29.306Z",
+      "published_at": "2026-12-11T01:30:11.858Z",
+      "expires_at": "2026-12-25T01:30:11.858Z",
       "waitlist_open": true,
       "waitlist_length": 4,
       "tour_slots": [
@@ -61,8 +61,8 @@
       ],
       "day_length": "full",
       "available_from": "2027-01-01",
-      "published_at": "2026-12-12T01:23:29.306Z",
-      "expires_at": "2026-12-26T01:23:29.306Z",
+      "published_at": "2026-12-12T01:30:11.858Z",
+      "expires_at": "2026-12-26T01:30:11.858Z",
       "waitlist_open": true,
       "waitlist_length": 3,
       "tour_slots": [
@@ -89,8 +89,8 @@
       ],
       "day_length": "full",
       "available_from": "2027-01-28",
-      "published_at": "2026-12-10T01:23:29.306Z",
-      "expires_at": "2026-12-24T01:23:29.306Z",
+      "published_at": "2026-12-10T01:30:11.858Z",
+      "expires_at": "2026-12-24T01:30:11.858Z",
       "waitlist_open": true,
       "waitlist_length": 2,
       "tour_slots": [
@@ -104,6 +104,6 @@
       "notes": "Toddler subsidy waitlist."
     }
   ],
-  "generated_at": "2026-12-14T01:23:29.365Z",
+  "generated_at": "2026-12-14T01:30:12.061Z",
   "demo_seed": true
 }
